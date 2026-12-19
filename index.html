@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soi Lag — Chẩn đoán nguyên nhân chậm/giật Android</title>
+  <link rel="icon" type="image/png" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="Soi Lag icon" />
+        <div>
+          <h1>Soi Lag</h1>
+          <p>com.phanmanhnhat.soilag</p>
+        </div>
+      </a>
+      <nav>
+        <a href="index.html">Giới thiệu</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h2>Hiểu đúng vì sao điện thoại Android chậm, giật hoặc nóng</h2>
+      <p>Công cụ chẩn đoán minh bạch chạy tại máy — không quảng cáo toàn màn hình, không dọn RAM ảo, không chạy dịch vụ nền.</p>
+      <div class="badges">
+        <span class="badge">Không dọn RAM ảo</span>
+        <span class="badge">Kiểm tra sâu ~2s</span>
+        <span class="badge">Song ngữ VI / EN</span>
+        <span class="badge">Android 10–16</span>
+      </div>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Chẩn đoán tức thì (Tầng A)</h3>
+        <p>Đọc trạng thái nhiệt &amp; thermal headroom, dư địa RAM trên ngưỡng LMK, bộ nhớ trống, uptime &amp; tỷ lệ ngủ sâu, tần số quét màn hình, tỷ lệ hiệu ứng, dịch vụ Trợ năng và trạng thái mạng.</p>
+      </div>
+      <div class="card">
+        <h3>Kiểm tra sâu (~2 giây)</h3>
+        <p>Chạy theo yêu cầu: đo nhịp khung hình (vsync), độ ổn định CPU (jitter), tốc độ ghi 4KB <code>fsync</code> và độ trễ SQLite. Tự động bỏ qua bài đo nặng khi máy quá nóng hoặc pin yếu.</p>
+      </div>
+      <div class="card">
+        <h3>App &amp; tệp đáng ngờ (tùy chọn)</h3>
+        <p>Hỗ trợ bật <em>Truy cập dữ liệu sử dụng</em> (sau hộp thoại giải thích rõ ràng) để phát hiện app bật lặp bất thường, và chọn thư mục qua SAF để soi tên tệp giả mạo hai đuôi (ví dụ <code>.pdf.apk</code>).</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Cam kết minh bạch (English &amp; Tiếng Việt)</h2>
+      <p class="note"><strong>Lưu ý:</strong> Android không root giới hạn quyền đọc <code>/proc/stat</code>, chỉ số PSI, RAM/CPU/wake-lock từng app khác và SMART chip nhớ flash. Soi Lag đánh dấu rõ các trường không đọc được thay vì đoán mò.</p>
+      <p><strong>English summary:</strong> Soi Lag runs all diagnostics, symptom checks, and optional usage/folder scans 100% locally on your Android device. No background services, no fullscreen ads, and no fake "1-tap RAM boost" claims. See our full <a href="privacy.html">Privacy Policy</a>.</p>
+    </div>
+
+    <footer>
+      <p>Nhà phát triển: Phan Mạnh Nhật &bull; Liên hệ: <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
+      <p>&copy; 2026 Soi Lag. <a href="privacy.html">Chính sách quyền riêng tư / Privacy Policy</a></p>
+    </footer>
+  </div>
+</body>
+</html>
