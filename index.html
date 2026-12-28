@@ -1,64 +1,163 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Soi Lag — Chẩn đoán nguyên nhân chậm/giật Android</title>
-  <link rel="icon" type="image/png" href="assets/app-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soi Lag — Tìm nguyên nhân điện thoại Android chậm, giật</title>
+  <meta name="description" content="Soi Lag tìm nguyên nhân điện thoại Android chậm, giật hoặc nóng. Chẩn đoán ngay trên máy, nói rõ giới hạn, không hứa tăng tốc một chạm.">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./nav.js" defer></script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="index.html">
-        <img src="assets/app-icon.png" alt="Soi Lag icon" />
-        <div>
-          <h1>Soi Lag</h1>
-          <p>com.phanmanhnhat.soilag</p>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/app-icon.png" alt="" width="32" height="32">
+        <span>Soi Lag</span>
       </a>
-      <nav>
-        <a href="index.html">Giới thiệu</a>
-        <a href="privacy.html">Privacy Policy</a>
+      <nav aria-label="Điều hướng trang">
+        <ul class="nav-list">
+          <li><a href="#gioi-thieu">Giới thiệu</a></li>
+          <li><a href="./huong-dan.html">Hướng dẫn</a></li>
+          <li><a href="./co-gi-moi.html">Có gì mới</a></li>
+          <li><a href="#chinh-sach">Chính sách</a></li>
+          <li><a href="#in-english">English</a></li>
+          <li><a href="#hoi-dap">Hỏi đáp</a></li>
+        </ul>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="hero">
-      <h2>Hiểu đúng vì sao điện thoại Android chậm, giật hoặc nóng</h2>
-      <p>Công cụ chẩn đoán minh bạch chạy tại máy — không quảng cáo toàn màn hình, không dọn RAM ảo, không chạy dịch vụ nền.</p>
-      <div class="badges">
-        <span class="badge">Không dọn RAM ảo</span>
-        <span class="badge">Kiểm tra sâu ~2s</span>
-        <span class="badge">Song ngữ VI / EN</span>
-        <span class="badge">Android 10–16</span>
+  <main class="container main-content">
+    <section id="gioi-thieu" class="card hero">
+      <img class="hero-icon" src="./assets/app-icon.png" alt="Biểu tượng ứng dụng Soi Lag" width="72" height="72" fetchpriority="high">
+      <div>
+        <span class="badge">Android 10 trở lên • Tiếng Việt và English</span>
+        <h1>Soi Lag</h1>
+        <p class="lead">Tìm nguyên nhân điện thoại Android chậm, giật hoặc nóng. App đo ngay trên máy, giải thích bằng lời dễ hiểu và chỉ chỗ cần chỉnh trong Cài đặt.</p>
+        <p class="meta-line">Mã gói Android: <code>com.phanmanhnhat.soilag</code> • Phiên bản: <code>1.1</code> (<a href="./co-gi-moi.html">có gì mới</a>)</p>
+        <div class="hero-actions">
+          <a class="btn-link" href="./huong-dan.html">Xem hướng dẫn sử dụng</a>
+          <a class="btn-link" href="./privacy.html">Xem Chính sách quyền riêng tư</a>
+        </div>
       </div>
     </section>
 
-    <div class="grid">
-      <div class="card">
-        <h3>Chẩn đoán tức thì (Tầng A)</h3>
-        <p>Đọc trạng thái nhiệt &amp; thermal headroom, dư địa RAM trên ngưỡng LMK, bộ nhớ trống, uptime &amp; tỷ lệ ngủ sâu, tần số quét màn hình, tỷ lệ hiệu ứng, dịch vụ Trợ năng và trạng thái mạng.</p>
-      </div>
-      <div class="card">
-        <h3>Kiểm tra sâu (~2 giây)</h3>
-        <p>Chạy theo yêu cầu: đo nhịp khung hình (vsync), độ ổn định CPU (jitter), tốc độ ghi 4KB <code>fsync</code> và độ trễ SQLite. Tự động bỏ qua bài đo nặng khi máy quá nóng hoặc pin yếu.</p>
-      </div>
-      <div class="card">
-        <h3>App &amp; tệp đáng ngờ (tùy chọn)</h3>
-        <p>Hỗ trợ bật <em>Truy cập dữ liệu sử dụng</em> (sau hộp thoại giải thích rõ ràng) để phát hiện app bật lặp bất thường, và chọn thư mục qua SAF để soi tên tệp giả mạo hai đuôi (ví dụ <code>.pdf.apk</code>).</p>
-      </div>
-    </div>
+    <section class="card" aria-labelledby="tinh-nang-heading">
+      <h2 id="tinh-nang-heading">Tính năng nổi bật</h2>
+      <ul class="feature-grid">
+        <li class="feature-item">
+          <span class="feature-title">Chẩn đoán tức thì</span>
+          <p class="feature-desc">Đọc nhiệt độ, RAM còn trống, bộ nhớ, thời gian máy đã chạy, tần số quét màn hình, dịch vụ Trợ năng và trạng thái mạng.</p>
+        </li>
+        <li class="feature-item">
+          <span class="feature-title">Hỏi nhanh triệu chứng</span>
+          <p class="feature-desc">Trả lời 4 câu về lúc máy hay lag để app xếp hạng nguyên nhân sát hơn.</p>
+        </li>
+        <li class="feature-item">
+          <span class="feature-title">Kiểm tra sâu khoảng 2 giây</span>
+          <p class="feature-desc">Đo nhịp khung hình, độ ổn định CPU và tốc độ ghi bộ nhớ. App tự bỏ qua bài đo nặng khi máy nóng hoặc pin yếu.</p>
+        </li>
+        <li class="feature-item">
+          <span class="feature-title">Soi app và tệp đáng ngờ</span>
+          <p class="feature-desc">Tùy chọn: tìm app tự bật lặp lại và tệp giả mạo hai đuôi như <code>.pdf.apk</code> trong thư mục bạn chọn. Đây không phải phần mềm diệt virus.</p>
+        </li>
+        <li class="feature-item">
+          <span class="feature-title">Lịch sử trên máy</span>
+          <p class="feature-desc">Lưu tối đa 50 lần đo để so sánh nhiệt độ, bộ nhớ và RAM với lần trước.</p>
+        </li>
+        <li class="feature-item">
+          <span class="feature-title">Quảng cáo tinh gọn</span>
+          <p class="feature-desc">Chỉ một banner nhỏ ở các tab phụ, không có quảng cáo toàn màn hình. Mua gói ủng hộ để tắt hẳn.</p>
+        </li>
+      </ul>
+    </section>
 
-    <div class="card">
-      <h2>Cam kết minh bạch (English &amp; Tiếng Việt)</h2>
-      <p class="note"><strong>Lưu ý:</strong> Android không root giới hạn quyền đọc <code>/proc/stat</code>, chỉ số PSI, RAM/CPU/wake-lock từng app khác và SMART chip nhớ flash. Soi Lag đánh dấu rõ các trường không đọc được thay vì đoán mò.</p>
-      <p><strong>English summary:</strong> Soi Lag runs all diagnostics, symptom checks, and optional usage/folder scans 100% locally on your Android device. No background services, no fullscreen ads, and no fake "1-tap RAM boost" claims. See our full <a href="privacy.html">Privacy Policy</a>.</p>
-    </div>
+    <section id="gioi-han" class="card" aria-labelledby="gioi-han-heading">
+      <h2 id="gioi-han-heading">Những điều app không làm</h2>
+      <p>Soi Lag không "dọn RAM", không tự tắt app khác và không chạy ngầm. Android cũng không cho app thường xem CPU, RAM của app khác hay độ hao mòn bộ nhớ. Chỉ số nào không đọc được, app ghi rõ là không đọc được.</p>
+    </section>
 
-    <footer>
-      <p>Nhà phát triển: Phan Mạnh Nhật &bull; Liên hệ: <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
-      <p>&copy; 2026 Soi Lag. <a href="privacy.html">Chính sách quyền riêng tư / Privacy Policy</a></p>
-    </footer>
-  </div>
+    <article id="chinh-sach" class="card card-policy">
+      <h2>Chính sách quyền riêng tư</h2>
+      <ul class="policy-highlights" aria-label="Tóm tắt quyền riêng tư">
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Không tài khoản</span>
+          <p class="policy-highlight-desc">Mở dùng ngay, không cần đăng nhập.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Chẩn đoán trên máy</span>
+          <p class="policy-highlight-desc">Số đo, tên tệp và danh sách app không gửi đi đâu.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Quảng cáo Google AdMob</span>
+          <p class="policy-highlight-desc">AdMob có thể thu thập mã quảng cáo và dữ liệu kỹ thuật.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Quyền tùy chọn</span>
+          <p class="policy-highlight-desc">Truy cập dữ liệu sử dụng chỉ bật khi bạn đồng ý.</p>
+        </li>
+      </ul>
+      <p>Trên đây chỉ là tóm tắt. Bản đầy đủ và có hiệu lực nằm ở trang riêng.</p>
+      <a class="btn-link" href="./privacy.html">Đọc Chính sách đầy đủ</a>
+    </article>
+
+    <section id="in-english" class="card" lang="en" aria-labelledby="in-english-heading">
+      <h2 id="in-english-heading">In English</h2>
+      <p><strong>Soi Lag</strong> finds out why an Android phone feels slow, janky or warm. Diagnostics run on your phone and are never uploaded. There is no fake "RAM boost" and no background service. One small Google AdMob banner appears on the secondary tabs, and a one-time support pack removes it.</p>
+      <a class="btn-link" href="./huong-dan.html#guide-en">Read the guide</a>
+      <a class="btn-link" href="./privacy.html#en">Read the full Privacy Policy</a>
+    </section>
+
+    <section id="hoi-dap" class="card" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Câu hỏi thường gặp</h2>
+      <div class="faq-list">
+        <details class="faq-item" name="faq">
+          <summary>App có làm máy nhanh hơn không?</summary>
+          <div class="faq-body">
+            <p>App không tự tăng tốc máy. App chỉ ra nguyên nhân có khả năng nhất và mở đúng mục Cài đặt để bạn tự chỉnh.</p>
+          </div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary>Vì sao có mục ghi "Không đọc được"?</summary>
+          <div class="faq-body">
+            <p>Mỗi hãng điện thoại mở một số chỉ số khác nhau. Khi máy không cung cấp chỉ số nào, app nói rõ và không coi đó là bình thường.</p>
+          </div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary>App có cần internet không?</summary>
+          <div class="faq-body">
+            <p>Chẩn đoán chạy được khi không có mạng. Internet chỉ dùng để tải quảng cáo, cấu hình quảng cáo và mua gói ủng hộ.</p>
+          </div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary>Làm sao tắt quảng cáo?</summary>
+          <div class="faq-body">
+            <p>Vào tab <strong>Cài đặt</strong>, mục <strong>Ủng hộ nhà phát triển</strong>, rồi chọn một gói. Bạn mua một lần qua Google Play, gói nào cũng tắt quảng cáo.</p>
+          </div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary>Đổi máy thì gói ủng hộ có còn không?</summary>
+          <div class="faq-body">
+            <p>Còn, nếu máy mới dùng cùng tài khoản Google Play. App tự nhận lại khi mở và có mạng.</p>
+          </div>
+        </details>
+        <details class="faq-item" name="faq">
+          <summary>Xóa dữ liệu đã lưu thế nào?</summary>
+          <div class="faq-body">
+            <p>Bấm <strong>Xóa lịch sử</strong> trong tab Lịch sử, hoặc gỡ ứng dụng.</p>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Phan Mạnh Nhật — Soi Lag (<code>com.phanmanhnhat.soilag</code>)</span>
+      <a href="#gioi-thieu">Lên đầu trang</a>
+    </div>
+  </footer>
 </body>
 </html>

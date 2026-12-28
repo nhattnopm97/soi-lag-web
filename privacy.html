@@ -1,85 +1,116 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Soi Lag</title>
-  <link rel="icon" type="image/png" href="assets/app-icon.png" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chính sách quyền riêng tư — Soi Lag</title>
+  <meta name="description" content="Chính sách quyền riêng tư chính thức của ứng dụng Soi Lag (com.phanmanhnhat.soilag).">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./nav.js" defer></script>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <a class="brand" href="index.html">
-        <img src="assets/app-icon.png" alt="Soi Lag icon" />
-        <div>
-          <h1>Privacy Policy — Soi Lag</h1>
-          <p>com.phanmanhnhat.soilag &bull; Cập nhật: 2026-12-19</p>
-        </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/app-icon.png" alt="" width="32" height="32">
+        <span>Soi Lag</span>
       </a>
-      <nav>
-        <a href="index.html">Trang chủ</a>
-        <a href="#en">English</a>
+      <nav aria-label="Điều hướng trang">
+        <ul class="nav-list">
+          <li><a href="./index.html">Trang chủ</a></li>
+          <li><a href="#vi">Tiếng Việt</a></li>
+          <li><a href="#en">English</a></li>
+        </ul>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="card">
-      <h2>Tiếng Việt — Chính sách quyền riêng tư</h2>
-      <p><strong>Soi Lag</strong> là ứng dụng chẩn đoán hiệu năng và giải thích nguyên nhân chậm/giật máy Android. <strong>Toàn bộ logic chẩn đoán, hỏi đáp triệu chứng và lịch sử đo được xử lý 100% cục bộ trên thiết bị của bạn.</strong></p>
-
-      <h3>1. Dữ liệu chẩn đoán &amp; sử dụng ứng dụng</h3>
-      <ul>
-        <li><strong>Không gửi bất kỳ dữ liệu chẩn đoán nào</strong> (thông số phần cứng, nhiệt độ, RAM, bộ nhớ, tên tệp quét, hoặc dữ liệu từ <code>PACKAGE_USAGE_STATS</code>) ra khỏi thiết bị.</li>
-        <li>Lịch sử các bản chụp chẩn đoán (tối đa 50 bản) lưu cục bộ trên máy và bạn có thể xóa bất cứ lúc nào trong mục <strong>Lịch sử</strong>.</li>
+  <main class="container main-content">
+    <article id="vi" class="card card-policy">
+      <span class="badge">Google Play Privacy Policy</span>
+      <h1>Chính sách quyền riêng tư — Soi Lag</h1>
+      <p class="meta-line">Mã gói: <code>com.phanmanhnhat.soilag</code> • Ngày hiệu lực: 28/12/2026 • Nhà phát triển: Phan Mạnh Nhật</p>
+      <ul class="policy-highlights" aria-label="Tóm tắt quyền riêng tư">
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Không tài khoản</span>
+          <p class="policy-highlight-desc">Mở dùng ngay, không cần đăng nhập.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Chẩn đoán trên máy</span>
+          <p class="policy-highlight-desc">Số đo, tên tệp và danh sách app không gửi đi đâu.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Quảng cáo Google AdMob</span>
+          <p class="policy-highlight-desc">AdMob có thể thu thập mã quảng cáo và dữ liệu kỹ thuật.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Quyền tùy chọn</span>
+          <p class="policy-highlight-desc">Truy cập dữ liệu sử dụng chỉ bật khi bạn đồng ý.</p>
+        </li>
       </ul>
 
-      <h3>2. Quảng cáo (Google AdMob — chỉ banner nhỏ)</h3>
-      <ul>
-        <li>Để duy trì phát triển miễn phí, Soi Lag hiển thị <strong>duy nhất 1 banner nhỏ (320×50dp)</strong> qua <strong>Google AdMob</strong> (không dùng quảng cáo toàn màn hình / pop-up) và mặc định yêu cầu <strong>quảng cáo không cá nhân hóa (<code>npa=1</code>)</strong> kèm hộp thoại <strong>UMP Consent</strong> khi khu vực yêu cầu.</li>
-        <li>SDK Google Mobile Ads có thể tự xử lý <strong>mã quảng cáo (Advertising ID)</strong>, <strong>địa chỉ IP</strong> (vị trí ước lượng), <strong>tương tác quảng cáo</strong> và <strong>nhật ký chẩn đoán SDK</strong> theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a>.</li>
+      <h2>1. Dữ liệu chẩn đoán</h2>
+      <p>Mọi phép đo, câu trả lời triệu chứng, tên tệp đã quét và dữ liệu sử dụng ứng dụng chỉ được xử lý trên điện thoại của bạn. Nhà phát triển không vận hành máy chủ và không nhận các dữ liệu này. Báo cáo chữ chỉ được gửi khi bạn tự bấm chia sẻ và chọn nơi nhận.</p>
+      <p>Lịch sử giữ tối đa 50 lần đo trên máy. Bạn xóa được trong tab <em>Lịch sử</em>, hoặc bằng cách gỡ ứng dụng.</p>
+
+      <h2>2. Quảng cáo (Google AdMob)</h2>
+      <p>Ứng dụng hiển thị một banner nhỏ ở các tab phụ qua <strong>Google AdMob</strong>, không có quảng cáo toàn màn hình, và mặc định yêu cầu quảng cáo không cá nhân hóa. Để phân phối, đo lường và chống gian lận, Google AdMob có thể tự động thu thập và chia sẻ qua kết nối mã hóa:</p>
+      <ul class="policy-list">
+        <li>Mã quảng cáo của thiết bị (<code>AD_ID</code>).</li>
+        <li>Vị trí ước lượng suy ra từ địa chỉ IP, không phải GPS.</li>
+        <li>Tương tác với ứng dụng và quảng cáo, cùng nhật ký sự cố và chẩn đoán của SDK.</li>
+      </ul>
+      <p>Xem thêm <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Chính sách quảng cáo của Google</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>. Ở khu vực có yêu cầu (như EEA/UK), bạn chọn trong hộp thoại của Google và đổi lại trong tab <em>Cài đặt</em> của ứng dụng.</p>
+      <p>Từ phiên bản 1.1, khi mở, ứng dụng tải một tệp cấu hình quảng cáo công khai từ GitHub Pages. Yêu cầu này không kèm dữ liệu cá nhân, nhưng GitHub có thể thấy địa chỉ IP của bạn như khi mở một trang web.</p>
+
+      <h2>3. Gói ủng hộ</h2>
+      <p>Từ phiên bản 1.1, bạn có thể mua gói ủng hộ để tắt quảng cáo. Google Play xử lý toàn bộ việc thanh toán theo chính sách của Google. Ứng dụng chỉ nhận biết gói nào đã được mua và không nhận thông tin thẻ hay tài khoản thanh toán của bạn.</p>
+
+      <h2>4. Quyền hệ thống</h2>
+      <ul class="policy-list">
+        <li><strong>Mạng</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): tải quảng cáo và cấu hình quảng cáo; xem trạng thái Wi-Fi, di động, VPN khi chẩn đoán.</li>
+        <li><strong>Truy cập dữ liệu sử dụng</strong> (<code>PACKAGE_USAGE_STATS</code>, tùy chọn): tìm app bật lặp hoặc chiếm nhiều bộ nhớ. Chỉ hoạt động khi bạn đồng ý trong thông báo và tự bật trong Cài đặt Android.</li>
+        <li><strong>Thư mục bạn chọn</strong>: chỉ đọc tên và dung lượng tệp, tối đa 500 mục, sâu 2 cấp. Ứng dụng không xin quyền truy cập toàn bộ bộ nhớ.</li>
+        <li><strong>Thanh toán</strong> (<code>com.android.vending.BILLING</code>): mua gói ủng hộ qua Google Play.</li>
+        <li><strong>Mã quảng cáo</strong> (<code>AD_ID</code> và các quyền quảng cáo của Google): phục vụ Google AdMob.</li>
+        <li><strong>Quyền kỹ thuật</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): do thư viện của Google khai báo. Soi Lag không chạy dịch vụ nền.</li>
       </ul>
 
-      <h3>3. Quyền trên thiết bị</h3>
-      <ul>
-        <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> <code>INTERNET</code> chỉ dùng cho Google AdMob tải banner; <code>ACCESS_NETWORK_STATE</code> kiểm tra trạng thái Wi-Fi/di động/VPN khi chẩn đoán "treo UI giả do mạng".</li>
-        <li><strong><code>PACKAGE_USAGE_STATS</code> (tùy chọn):</strong> Chỉ kích hoạt sau hộp thoại thông báo rõ ràng (Prominent Disclosure) và người dùng tự bật trong <em>Cài đặt Android → Truy cập dữ liệu sử dụng</em>.</li>
-        <li><strong>Trình chọn thư mục hệ thống (SAF):</strong> Chỉ đọc tên và dung lượng trong thư mục bạn chọn (tối đa 500 mục, sâu 2 cấp); không xin quyền truy cập toàn bộ bộ nhớ.</li>
-      </ul>
+      <h2>5. Trẻ em &amp; Liên hệ</h2>
+      <p>Ứng dụng không hướng tới trẻ em dưới 13 tuổi và nhà phát triển không cố ý thu thập thông tin cá nhân của trẻ em.</p>
+      <div class="notice-box">
+        <p><strong>Nhà phát triển:</strong> Phan Mạnh Nhật</p>
+        <p><strong>Email hỗ trợ:</strong> <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
+      </div>
+    </article>
 
-      <h3>4. Liên hệ</h3>
-      <p>Nhà phát triển: Phan Mạnh Nhật — <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
+    <section id="en" class="card" lang="en" aria-labelledby="en-heading">
+      <h2 id="en-heading">Privacy Policy (English)</h2>
+      <p class="meta-line">Effective date: December 28, 2026 • Package: <code>com.phanmanhnhat.soilag</code> • Developer: Phan Mạnh Nhật</p>
+      <p><strong>Diagnostic data.</strong> All measurements, symptom answers, scanned file names and app usage data are processed only on your phone. The developer runs no server and never receives this data. A text report leaves the phone only when you tap share and choose where to send it. Up to 50 scans are kept on the device; clear them in the <em>History</em> tab or by uninstalling the app.</p>
+      <p><strong>Ads.</strong> The app shows one small banner on the secondary tabs through <strong>Google AdMob</strong>, with no full-screen ads, and requests non-personalized ads by default. To serve and measure ads and prevent fraud, Google AdMob may automatically collect and share, over encrypted connections, the Advertising ID (<code>AD_ID</code>), approximate location derived from the IP address, app and ad interactions, and crash and diagnostics data of its SDK. See <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. Where required (such as the EEA/UK), you choose in Google's consent dialog and can change your choice in the app's <em>Settings</em> tab.</p>
+      <p>From version 1.1, the app downloads a public ad configuration file from GitHub Pages when it starts. The request carries no personal data, but GitHub can see your IP address, as with any website.</p>
+      <p><strong>Support packs.</strong> From version 1.1, you can buy a support pack that turns off the ads. Google Play handles the whole payment under Google's own policies. The app only learns which pack was bought and never receives your card or payment account details.</p>
+      <p>The app uses these permissions:</p>
+      <ul class="policy-list">
+        <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): load ads and the ad configuration; check Wi-Fi, mobile and VPN status during diagnosis.</li>
+        <li><strong>Usage Access</strong> (<code>PACKAGE_USAGE_STATS</code>, optional): find apps that keep relaunching or use a lot of storage. It works only after you agree to the in-app notice and turn it on in Android settings.</li>
+        <li><strong>A folder you choose</strong>: reads only file names and sizes, up to 500 entries and 2 levels deep. The app does not request access to all files.</li>
+        <li><strong>Billing</strong> (<code>com.android.vending.BILLING</code>): buy support packs through Google Play.</li>
+        <li><strong>Advertising ID</strong> (<code>AD_ID</code> and Google's ad permissions): used by Google AdMob.</li>
+        <li><strong>Technical permissions</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): declared by Google libraries. Soi Lag runs no background service.</li>
+      </ul>
+      <p>The app is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+      <p><strong>Support contact:</strong> Phan Mạnh Nhật — <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
     </section>
+  </main>
 
-    <section class="card" id="en">
-      <h2>English — Privacy Policy</h2>
-      <p><strong>Soi Lag</strong> is an Android performance diagnostic and explanation tool. <strong>All diagnostics, symptom checks, and scan history run 100% locally on your device.</strong></p>
-
-      <h3>1. Diagnostic &amp; Usage Data</h3>
-      <ul>
-        <li><strong>Zero diagnostic data leaves your phone</strong> (hardware metrics, thermal/RAM/storage readings, scanned filenames, or optional <code>PACKAGE_USAGE_STATS</code> data are never uploaded to any server).</li>
-        <li>Up to 50 local snapshot summaries are stored strictly on-device and can be cleared anytime under <strong>History</strong>.</li>
-      </ul>
-
-      <h3>2. Advertising (Google AdMob — compact banner only)</h3>
-      <ul>
-        <li>To support free development, Soi Lag displays a <strong>single compact 320×50dp banner ad</strong> via <strong>Google AdMob</strong> (no fullscreen interstitials or app-open ads), configured for <strong>non-personalized ads (<code>npa=1</code>)</strong> by default with <strong>Google UMP Consent</strong> where required.</li>
-        <li>The Google Mobile Ads SDK may automatically collect or share <strong>Advertising ID</strong>, <strong>IP address</strong> (coarse location), <strong>ad interaction events</strong>, and <strong>SDK diagnostics</strong> under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
-      </ul>
-
-      <h3>3. Permissions</h3>
-      <ul>
-        <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> <code>INTERNET</code> is used solely by Google AdMob to load banner ads; <code>ACCESS_NETWORK_STATE</code> checks Wi-Fi/cellular/VPN status for perceived UI freezes.</li>
-        <li><strong><code>PACKAGE_USAGE_STATS</code> (optional):</strong> Enabled only after an in-app Prominent Disclosure and manual toggle in <em>Android Settings → Usage Access</em>.</li>
-        <li><strong>System Folder Picker (SAF):</strong> Inspects filenames and sizes only inside the single folder you pick (max 500 entries, depth 2). No broad storage permission is requested.</li>
-      </ul>
-
-      <h3>4. Contact</h3>
-      <p>Developer: Phan Manh Nhat — <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a></p>
-    </section>
-
-    <footer>
-      <p>&copy; 2026 Soi Lag (<code>com.phanmanhnhat.soilag</code>)</p>
-    </footer>
-  </div>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Phan Mạnh Nhật — Soi Lag (<code>com.phanmanhnhat.soilag</code>)</span>
+      <a href="#vi">Lên đầu trang</a>
+    </div>
+  </footer>
 </body>
 </html>

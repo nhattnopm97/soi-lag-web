@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hướng dẫn sử dụng — Soi Lag</title>
+  <meta name="description" content="Cách đọc kết quả chẩn đoán, chạy Kiểm tra sâu, soi app và tệp đáng ngờ, và tắt quảng cáo trong ứng dụng Soi Lag.">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./nav.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img class="brand-icon" src="./assets/app-icon.png" alt="" width="32" height="32">
+        <span>Soi Lag</span>
+      </a>
+      <nav aria-label="Điều hướng trang">
+        <ul class="nav-list">
+          <li><a href="#chan-doan">Chẩn đoán</a></li>
+          <li><a href="#kiem-tra">Kiểm tra</a></li>
+          <li><a href="#lich-su">Lịch sử</a></li>
+          <li><a href="#cai-dat">Cài đặt</a></li>
+          <li><a href="#guide-en">English</a></li>
+          <li><a href="./co-gi-moi.html">Có gì mới</a></li>
+          <li><a href="./index.html">Trang chủ</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section id="huong-dan" class="card">
+      <h1>Hướng dẫn sử dụng</h1>
+      <p class="lead">Mở app là có kết quả ngay. Các bước dưới đây giúp kết quả sát hơn.</p>
+      <p class="meta-line">Hướng dẫn này dành cho phiên bản <code>1.1</code> trở lên.</p>
+    </section>
+
+    <section id="chan-doan" class="card" aria-labelledby="chan-doan-heading">
+      <h2 id="chan-doan-heading">Tìm nguyên nhân máy lag</h2>
+      <ol class="policy-list">
+        <li>Mở tab <strong>Chẩn đoán</strong>. App tự quét và xếp nguyên nhân có khả năng nhất lên đầu.</li>
+        <li>Mở <strong>Hỏi nhanh triệu chứng</strong> và trả lời 4 câu. Thứ tự nguyên nhân đổi theo câu trả lời.</li>
+        <li>Bấm <strong>Kiểm tra sâu (~2s)</strong> và để yên máy cho tới khi đo xong.</li>
+        <li>Bấm <strong>Mở Cài đặt</strong> ở nguyên nhân bạn muốn xử lý. App chỉ mở đúng mục, bạn tự quyết định chỉnh gì.</li>
+        <li>Bấm <strong>Quét lại</strong> để xem đã khá hơn chưa.</li>
+      </ol>
+      <p class="notice-box">Nên đo đúng lúc máy đang lag. Đo khi máy rảnh thường cho kết quả tốt hơn thực tế.</p>
+    </section>
+
+    <section id="kiem-tra" class="card" aria-labelledby="kiem-tra-heading">
+      <h2 id="kiem-tra-heading">Soi app và tệp đáng ngờ</h2>
+      <ul class="policy-list">
+        <li>App bật lặp: trong tab <strong>Kiểm tra</strong>, bấm <strong>Bật quyền Dữ liệu sử dụng</strong>, đọc thông báo rồi bật Soi Lag trong Cài đặt Android. Bạn tắt lại lúc nào cũng được.</li>
+        <li>Tệp đáng ngờ: bấm <strong>Chọn thư mục để quét</strong> và chọn thư mục như Download. App xem tối đa 500 mục, sâu 2 cấp.</li>
+      </ul>
+      <p>App chỉ xem tên và dung lượng tệp, không mở nội dung và không xóa gì. Đây không phải phần mềm diệt virus.</p>
+    </section>
+
+    <section id="lich-su" class="card" aria-labelledby="lich-su-heading">
+      <h2 id="lich-su-heading">So sánh với lần trước</h2>
+      <p>Tab <strong>Lịch sử</strong> giữ tối đa 50 lần đo ngay trên máy. Bấm <strong>Xóa lịch sử</strong> để xóa hết.</p>
+    </section>
+
+    <section id="cai-dat" class="card" aria-labelledby="cai-dat-heading">
+      <h2 id="cai-dat-heading">Đổi cài đặt</h2>
+      <ul class="policy-list">
+        <li>Ngôn ngữ: chọn Tiếng Việt, English hoặc theo hệ thống.</li>
+        <li>Tắt quảng cáo: chọn một gói trong mục <strong>Ủng hộ nhà phát triển</strong>. Bạn mua một lần qua Google Play. Không thấy mục này nghĩa là app chưa lấy được gói từ Google Play, bạn hãy kiểm tra mạng.</li>
+        <li>Gửi kết quả cho người khác: bấm <strong>Chia sẻ báo cáo chữ</strong> ở cuối trang.</li>
+      </ul>
+    </section>
+
+    <section id="guide-en" class="card" lang="en" aria-labelledby="guide-en-heading">
+      <h2 id="guide-en-heading">In English</h2>
+      <p><strong>Find the cause.</strong> Open Diagnose: the most likely cause is at the top. Answer the 4 symptom questions, then tap "Deep Probe (~2s)" and leave the phone still. Measure while the phone is lagging for the most useful result.</p>
+      <p><strong>Apps and files.</strong> In Hygiene, you can allow Usage Access to spot apps that keep relaunching, or choose a folder to check for suspicious file names. The app never opens or deletes your files, and it is not an antivirus.</p>
+      <p><strong>History.</strong> Up to 50 scans stay on your phone. You can clear them at any time.</p>
+      <p><strong>Remove ads.</strong> Settings → Support the developer. It is a one-time purchase through Google Play.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Phan Mạnh Nhật — Soi Lag (<code>com.phanmanhnhat.soilag</code>)</span>
+      <a href="#huong-dan">Lên đầu trang</a>
+    </div>
+  </footer>
+</body>
+</html>
